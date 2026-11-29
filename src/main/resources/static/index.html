@@ -57,6 +57,8 @@
     <ul>
       <li><b>LAB 01:</b> Zmieniono: nazwa projektu, konta zespołu, wizytówka</li>
       <li><b>LAB 02:</b> Encje <code>Building</code>, <code>Room</code> (enum <code>RoomType</code>), <code>Reservation</code> (enum <code>ReservationStatus</code>) i <code>Notification</code>, klasa wbudowana <code>ModificationInfo</code> (data i autor zmiany) w rezerwacji oraz dane startowe w <code>data.sql</code></li>
+      <li><b>LAB 03:</b> Relacje: <code>@ManyToOne</code> (rezerwacja → salka i konto, salka → budynek, powiadomienie → konto), <code>@OneToMany</code> (budynek → salki), <code>@OneToOne</code> (karta biblioteczna → konto), <code>@ManyToMany</code> (salki i wyposażenie <code>Equipment</code>), diagram w <code>SCHEMAT.md</code></li>
+      <li><b>LAB 04:</b> Repozytoria <code>Reservation</code>, <code>Room</code>, <code>Building</code>, <code>Equipment</code>, <code>Notification</code>, <code>LibraryCard</code> oraz pytania inwestora z testami <code>@DataJpaTest</code>: P1 rezerwacje użytkownika od najnowszej (zapytanie pochodne), P2 salki z rezerwacją o danym statusie (<code>@Query</code> z <code>JOIN</code>), P3 liczba powiadomień na użytkownika (<code>GROUP BY</code> z projekcją); dane testowe w <code>src/test/resources/sql</code></li>
     </ul>
     <p class="muted">Na kolejnych laboratoriach dopisujcie tu kolejne punkty.</p>
   </section>
